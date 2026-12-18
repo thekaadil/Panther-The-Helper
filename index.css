@@ -1,0 +1,148 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #102a35, #1c493e);
+  color: rgb(145, 56, 56);
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.game-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  padding: 20px 5px;
+}
+
+.logo {
+  font-size: clamp(25px, 5vw, 38px);
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #a9f5bd;
+}
+
+.subtitle {
+  margin-top: 10px;
+  color: #d0e6d7;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: #173b3b;
+  padding: 16px;
+  border-radius: 12px 12px 0 0;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.stats div {
+  color: #b9f4c7;
+}
+
+.canvas-wrap {
+  position: relative;
+  border: 3px solid #8bd4a0;
+  border-radius: 0 0 12px 12px;
+  overflow: hidden;
+  background: #315d43;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(9, 30, 34, 0.94);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  gap: 20px;
+}
+
+.overlay h1 {
+  color: #a9f5bd;
+  font-size: clamp(25px, 5vw, 43px);
+}
+
+.overlay p {
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+.overlay h2 {
+  color: #ffdc82;
+}
+
+button {
+  background: linear-gradient(135deg, #53d58c, #279c73);
+  color: #092b24;
+  padding: 15px 28px;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, filter 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.hidden {
+  display: none;
+}
+
+.instructions {
+  background: #173b3b;
+  margin-top: 18px;
+  padding: 20px;
+  border-radius: 12px;
+  line-height: 1.9;
+}
+
+.instructions h3 {
+  color: #a9f5bd;
+  margin-bottom: 8px;
+}
+
+footer {
+  text-align: center;
+  color: #b8d7c3;
+  padding: 20px 5px;
+  font-size: 13px;
+}
+
+@media (max-width: 550px) {
+  body {
+    padding: 8px;
+  }
+
+  .stats {
+    font-size: 13px;
+  }
+
+  .instructions {
+    font-size: 13px;
+  }
+}
